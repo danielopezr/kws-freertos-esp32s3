@@ -1,0 +1,113 @@
+{
+ "dnn": {
+  "clips": 150,
+  "agree": 150,
+  "agreement": 1.0,
+  "acc_python": 0.7333333333333333,
+  "acc_board": 0.7333333333333333,
+  "differ": [],
+  "acc_python_150": 0.7333333333333333,
+  "board_summary": {
+   "model": "dnn",
+   "mem": "sram",
+   "correct": "110",
+   "total": "150",
+   "acc": "0.7333",
+   "mfcc_clip_us": "30464",
+   "inf_mean_us": "22446",
+   "arena_used": "8716"
+  },
+  "optimized_kernels": {
+   "clips": 150,
+   "agree": 150,
+   "agreement": 1.0,
+   "acc_python": 0.7333333333333333,
+   "acc_board": 0.7333333333333333,
+   "differ": [],
+   "acc_python_150": 0.7333333333333333
+  }
+ },
+ "cnn": {
+  "clips": 150,
+  "agree": 150,
+  "agreement": 1.0,
+  "acc_python": 0.8933333333333333,
+  "acc_board": 0.8933333333333333,
+  "differ": [],
+  "acc_python_150": 0.8933333333333333,
+  "board_summary": {
+   "model": "cnn",
+   "mem": "sram",
+   "correct": "134",
+   "total": "150",
+   "acc": "0.8933",
+   "mfcc_clip_us": "30467",
+   "inf_mean_us": "18350",
+   "arena_used": "52524"
+  },
+  "optimized_kernels": {
+   "clips": 150,
+   "agree": 149,
+   "agreement": 0.9933333333333333,
+   "acc_python": 0.9,
+   "acc_board": 0.8933333333333333,
+   "differ": [
+    {
+     "clip": 17,
+     "label": 1,
+     "python": 1,
+     "board": 8
+    }
+   ],
+   "acc_python_150": 0.9
+  }
+ },
+ "dscnn": {
+  "clips": 150,
+  "agree": 150,
+  "agreement": 1.0,
+  "acc_python": 0.9133333333333333,
+  "acc_board": 0.9133333333333333,
+  "differ": [],
+  "acc_python_150": 0.9133333333333333,
+  "board_summary": {
+   "model": "dscnn",
+   "mem": "psram",
+   "correct": "137",
+   "total": "150",
+   "acc": "0.9133",
+   "mfcc_clip_us": "30471",
+   "inf_mean_us": "1064873",
+   "arena_used": "458876"
+  },
+  "optimized_kernels": {
+   "clips": 150,
+   "agree": 148,
+   "agreement": 0.9866666666666667,
+   "acc_python": 0.9,
+   "acc_board": 0.9133333333333333,
+   "differ": [
+    {
+     "clip": 4,
+     "label": 8,
+     "python": 7,
+     "board": 8
+    },
+    {
+     "clip": 17,
+     "label": 1,
+     "python": 8,
+     "board": 1
+    }
+   ],
+   "acc_python_150": 0.9
+  }
+ },
+ "mfcc_c_vs_python": {
+  "max_abs_err": 2.193450927734375e-05,
+  "mean_abs_err": 4.685999499542959e-07,
+  "int8_equal": 1.0,
+  "int8_max_diff": 0,
+  "values": 294000
+ }
+}
