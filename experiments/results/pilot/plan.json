@@ -1,0 +1,113 @@
+{
+ "design": "pilot",
+ "fingerprint": "4709cf9ffd505b0d",
+ "seed": 1100,
+ "replicates": 5,
+ "runs": [
+  {
+   "order": 1,
+   "run_id": "pilot-T01-R1",
+   "treatment": 1,
+   "replicate": 1,
+   "seed": 747001645,
+   "factors": {
+    "model": "cnn"
+   },
+   "cfg": {
+    "demo": "off",
+    "affinity": "none",
+    "prio": "equal",
+    "load": "off",
+    "mem": "sram",
+    "alloc": "static",
+    "frag": "0",
+    "seq": "full",
+    "model": "cnn"
+   }
+  },
+  {
+   "order": 2,
+   "run_id": "pilot-T01-R5",
+   "treatment": 1,
+   "replicate": 5,
+   "seed": 1565197207,
+   "factors": {
+    "model": "cnn"
+   },
+   "cfg": {
+    "demo": "off",
+    "affinity": "none",
+    "prio": "equal",
+    "load": "off",
+    "mem": "sram",
+    "alloc": "static",
+    "frag": "0",
+    "seq": "full",
+    "model": "cnn"
+   }
+  },
+  {
+   "order": 3,
+   "run_id": "pilot-T01-R2",
+   "treatment": 1,
+   "replicate": 2,
+   "seed": 916756265,
+   "factors": {
+    "model": "cnn"
+   },
+   "cfg": {
+    "demo": "off",
+    "affinity": "none",
+    "prio": "equal",
+    "load": "off",
+    "mem": "sram",
+    "alloc": "static",
+    "frag": "0",
+    "seq": "full",
+    "model": "cnn"
+   }
+  },
+  {
+   "order": 4,
+   "run_id": "pilot-T01-R3",
+   "treatment": 1,
+   "replicate": 3,
+   "seed": 11217216,
+   "factors": {
+    "model": "cnn"
+   },
+   "cfg": {
+    "demo": "off",
+    "affinity": "none",
+    "prio": "equal",
+    "load": "off",
+    "mem": "sram",
+    "alloc": "static",
+    "frag": "0",
+    "seq": "full",
+    "model": "cnn"
+   }
+  },
+  {
+   "order": 5,
+   "run_id": "pilot-T01-R4",
+   "treatment": 1,
+   "replicate": 4,
+   "seed": 320358887,
+   "factors": {
+    "model": "cnn"
+   },
+   "cfg": {
+    "demo": "off",
+    "affinity": "none",
+    "prio": "equal",
+    "load": "off",
+    "mem": "sram",
+    "alloc": "static",
+    "frag": "0",
+    "seq": "full",
+    "model": "cnn"
+   }
+  }
+ ]
+}
