@@ -9,10 +9,10 @@ Final project for an **Operating Systems** course. It measures how FreeRTOS sche
 | Phase | Scope | Status |
 | --- | --- | --- |
 | 0 | Repository and structure | ✅ |
-| 1 | Models (DNN, CNN, DS-CNN), base firmware and baseline characterization | ⏳ |
-| 2 | Experiment A: scheduling | ⏳ |
-| 3 | Experiments B and C: memory and fragmentation | ⏳ |
-| 4 | Experiment D: alternative strategy and comparison | ⏳ |
+| 1 | Models (DNN, CNN, DS-CNN), base firmware and baseline characterization | ✅ |
+| 2 | Experiment A: scheduling | ✅ |
+| 3 | Experiments B and C: memory and fragmentation | ✅ |
+| 4 | Experiment D: alternative strategy and comparison | ✅ |
 
 ## Hardware
 
