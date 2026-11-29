@@ -1,0 +1,189 @@
+    0.118 < ESP-ROM:esp32s3-20210327
+    0.125 < Build:Mar 27 2021
+    0.131 < rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+    0.131 < SPIWP:0xee
+    0.131 < mode:DIO, clock div:1
+    0.136 < load:0x3fce2820,len:0x1534
+    0.136 < load:0x403c8700,len:0xda0
+    0.136 < load:0x403cb700,len:0x2f94
+    0.138 < entry 0x403c8908
+    0.144 < I (24) boot: ESP-IDF v6.0.3 2nd stage bootloader
+    0.149 < I (25) boot: compile time Nov 20 2026 05:36:49
+    0.155 < I (25) boot: Multicore bootloader
+    0.155 < I (25) boot: chip revision: v0.2
+    0.160 < I (28) boot: efuse block revision: v1.4
+    0.160 < I (31) boot.esp32s3: Boot SPI Speed : 80MHz
+    0.166 < I (35) boot.esp32s3: SPI Mode       : DIO
+    0.171 < I (39) boot.esp32s3: SPI Flash Size : 16MB
+    0.177 < I (43) boot: Enabling RNG early entropy source...
+    0.177 < I (47) boot: Partition Table:
+    0.183 < I (50) boot: ## Label            Usage          Type ST Offset   Length
+    0.188 < I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+    0.199 < I (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+    0.205 < I (69) boot:  2 factory          factory app      00 00 00010000 00300000
+    0.210 < I (76) boot:  3 sequence         Unknown data     01 40 00310000 00a00000
+    0.210 < I (82) boot: End of partition table
+    0.218 < I (86) esp_image: segment 0: paddr=00010020 vaddr=3c040020 size=ac680h (706176) map
+    0.344 < I (220) esp_image: segment 1: paddr=000bc6a8 vaddr=3fc91c00 size=03684h ( 13956) load
+    0.350 < I (223) esp_image: segment 2: paddr=000bfd34 vaddr=40374000 size=002e4h (   740) load
+    0.356 < I (224) esp_image: segment 3: paddr=000c0020 vaddr=42000020 size=36478h (222328) map
+    0.392 < I (271) esp_image: segment 4: paddr=000f64a0 vaddr=403742e4 size=0d864h ( 55396) load
+    0.408 < I (283) esp_image: segment 5: paddr=00103d0c vaddr=50000000 size=00024h (    36) load
+    0.414 < I (290) boot: Loaded app from partition at offset 0x10000
+    0.415 < I (290) boot: Disabling RNG early entropy source...
+    0.421 < I (302) octal_psram: vendor id    : 0x0d (AP)
+    0.427 < I (302) octal_psram: dev id       : 0x02 (generation 3)
+    0.432 < I (302) octal_psram: density      : 0x03 (64 Mbit)
+    0.438 < I (304) octal_psram: good-die     : 0x01 (Pass)
+    0.438 < I (308) octal_psram: Latency      : 0x01 (Fixed)
+    0.443 < I (312) octal_psram: VCC          : 0x01 (3V)
+    0.449 < I (317) octal_psram: SRF          : 0x01 (Fast Refresh)
+    0.454 < I (321) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+    0.460 < I (326) octal_psram: BurstLen     : 0x01 (32 Byte)
+    0.466 < I (331) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+    0.466 < I (336) octal_psram: DriveStrength: 0x00 (1/1)
+    0.471 < I (340) MSPI Timing: Enter psram timing tuning
+    0.477 < I (345) esp_psram: Found 8MB PSRAM device
+    0.477 < I (348) esp_psram: Speed: 80MHz
+    0.479 < I (351) cpu_start: Multicore app
+    0.879 < I (761) esp_psram: SPI SRAM memory test OK
+    0.894 < I (769) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+    0.894 < I (769) cpu_start: Pro cpu start user code
+    0.899 < I (769) cpu_start: cpu freq: 240000000 Hz
+    0.905 < I (771) app_init: Application information:
+    0.905 < I (775) app_init: Project name:     kws_freertos
+    0.910 < I (779) app_init: App version:      ddf5743-dirty
+    0.916 < I (784) app_init: Compile time:     Nov 25 2026 18:00:15
+    0.922 < I (789) app_init: ELF file SHA256:  80018ca17...
+    0.927 < I (793) app_init: ESP-IDF:          v6.0.3
+    0.927 < I (797) efuse_init: Min chip rev:     v0.0
+    0.933 < I (801) efuse_init: Max chip rev:     v0.99 
+    0.938 < I (805) efuse_init: Chip rev:         v0.2
+    0.944 < I (809) heap_init: Initializing. RAM available for dynamic allocation:
+    0.950 < I (815) heap_init: At 3FCA5390 len 00044380 (272 KiB): RAM
+    0.955 < I (820) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+    0.960 < I (825) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+    0.966 < I (830) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+    0.972 < I (836) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+    0.972 < I (843) spi_flash: detected chip: generic
+    0.977 < I (846) spi_flash: flash io: dio
+    0.983 < I (849) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+    0.988 < I (855) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+    0.990 < I (862) main_task: Started on CPU0
+    1.006 < I (886) main_task: Calling app_main()
+    1.011 < ESP-IDF v6.0.3 | cores=2 rev=2
+    1.016 < free internal=323728 B (largest block 262144 B) | free PSRAM=8378608 B
+    1.016 < sequence partition: mapped
+    1.016 < READY
+    1.016 > CFG model=cnn affinity=none prio=equal load=off mem=sram alloc=static frag=0 seq=full demo=off seed=747001645
+    1.028 < OK
+  309.047 < DET,25621,5,240
+  309.047 < DET,64297,4,254
+  309.047 < DET,94345,10,253
+  309.052 < DET,124519,3,205
+  309.052 < DET,154938,8,253
+  309.052 < DET,191917,3,253
+  309.052 < DET,281876,4,233
+  309.058 < DET,320101,10,255
+  309.058 < DET,378267,9,246
+  309.058 < DET,413729,4,214
+  309.063 < DET,444429,7,254
+  309.063 < DET,480777,10,253
+  309.063 < DET,506967,2,255
+  309.063 < DET,599488,6,238
+  309.069 < DET,697706,7,249
+  309.069 < DET,732649,10,255
+  309.069 < DET,760658,4,252
+  309.074 < DET,828881,8,204
+  309.074 < DET,891005,3,218
+  309.074 < DET,925437,6,255
+  309.074 < DET,956206,9,205
+  309.080 < DET,991707,3,237
+  309.080 < DET,1016944,5,238
+  309.080 < DET,1048385,10,204
+  309.085 < DET,1091610,11,255
+  309.085 < DET,1118549,6,218
+  309.085 < DET,1174458,11,251
+  309.091 < DET,1217717,6,254
+  309.091 < DET,1271423,2,253
+  309.091 < DET,1306569,3,238
+  309.091 < DET,1334862,10,255
+  309.096 < DET,1389539,8,220
+  309.096 < DET,1405222,10,248
+  309.097 < DET,1436125,2,255
+  309.102 < DET,1476443,9,219
+  309.102 < DET,1497904,9,212
+  309.102 < DET,1563611,6,255
+  309.108 < DET,1600226,9,255
+  309.108 < DET,1623362,8,247
+  309.108 < DET,1656590,3,216
+  309.108 < DET,1690533,3,249
+  309.113 < DET,1787165,6,219
+  309.113 < DET,1824006,9,255
+  309.113 < DET,1854199,8,208
+  309.119 < DET,1913026,11,246
+  309.119 < DET,2039381,3,236
+  309.119 < DET,2077007,2,248
+  309.124 < DET,2109429,10,250
+  309.124 < DET,2169621,5,222
+  309.124 < DET,2202763,6,255
+  309.124 < DET,2235078,5,247
+  309.130 < DET,2263602,11,254
+  309.130 < DET,2396685,6,211
+  309.130 < DET,2459311,7,221
+  309.135 < DET,2492920,5,214
+  309.136 < DET,2582098,6,254
+  309.136 < DET,2651587,7,254
+  309.141 < DET,2680523,4,255
+  309.141 < DET,2718639,8,248
+  309.141 < DET,2784586,11,206
+  309.141 < DET,2813561,11,242
+  309.146 < DET,2851928,8,235
+  309.146 < DET,2903061,5,218
+  309.146 < DET,2974452,7,255
+  309.152 < DET,3038006,4,229
+  309.152 < DET,3066584,8,206
+  309.152 < DET,3095638,4,216
+  309.157 < DET,3132191,3,234
+  309.158 < DET,3163150,11,255
+  309.158 < DET,3233132,5,217
+  309.158 < DET,3256796,2,248
+  309.163 < DET,3291898,4,248
+  309.163 < DET,3321674,5,245
+  309.163 < DET,3337674,5,212
+  309.169 < DET,3354109,5,251
+  309.169 < DET,3371708,2,235
+  309.169 < DET,3391054,10,247
+  309.174 < DET,3415609,4,207
+  309.174 < DET,3447765,2,255
+  309.174 < DET,3481571,11,246
+  309.174 < DET,3510073,4,251
+  309.180 < DET,3707906,5,222
+  309.180 < DET,3735220,2,254
+  309.180 < DET,3770516,7,239
+  309.185 < DET,3802987,7,238
+  309.185 < DET,3834238,11,227
+  309.185 < DET,3871486,11,245
+  309.191 < DET,3936997,7,243
+  309.191 < DET,3963117,7,208
+  309.191 < DET,4032149,10,210
+  309.191 < DET,4159542,5,234
+  309.196 < DET,4215059,2,238
+  309.196 < DET,4283746,9,244
+  309.196 < DET,4326352,6,210
+  309.202 < DET,4345392,9,245
+  309.202 < DET,4382176,6,254
+  309.202 < DET,4457111,2,209
+  309.207 < DET,4504132,3,228
+  309.208 < DET,4548485,9,241
+  309.208 < DET,4568109,6,231
+  309.208 < DET,4700674,8,221
+  309.213 < DET,4738460,8,252
+  309.213 < DET,4768115,8,243
+  309.213 < DET,4794853,2,255
+  309.224 < TASK,T1,stack_free_min=3284,cpu_pct=0.51,activations=15394,resp_mean_us=63,resp_max_us=106
+  309.230 < TASK,T2,stack_free_min=3380,cpu_pct=3.95,activations=15394,resp_mean_us=4455,resp_max_us=19262
+  309.241 < TASK,T3,stack_free_min=6804,cpu_pct=18.43,activations=3069,resp_mean_us=18450,resp_max_us=18602
+  309.246 < TASK,T4,stack_free_min=2404,cpu_pct=0.08,activations=3080,resp_mean_us=49,resp_max_us=84
+  309.281 < RESULT,inferences=3069,inf_mean_us=17653,inf_sd_us=8,inf_p95_us=17663,inf_max_us=17801,blocks_total=15394,blocks_lost=1,dma_ovf=1,ring_ovf=0,heap_free_min=238992,heap_largest_block=262144,psram_free_min=8378048,arena_bytes=52524,alloc_fail=0,load_us=2548,largest_block_min=196608,run_alloc_fail=0,inf_skipped=0,inf_fail=0,detections=104,threshold=0.80,t1_gap_max_us=20058,run_ms=307900,seq_inserted=125772
+  309.281 < DONE

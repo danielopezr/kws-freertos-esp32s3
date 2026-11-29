@@ -1,0 +1,582 @@
+{
+ "status": "ok",
+ "result": {
+  "inferences": 3062,
+  "inf_mean_us": 17654,
+  "inf_sd_us": 7,
+  "inf_p95_us": 17663,
+  "inf_max_us": 17805,
+  "blocks_total": 15358,
+  "blocks_lost": 0,
+  "dma_ovf": 0,
+  "ring_ovf": 0,
+  "heap_free_min": 238992,
+  "heap_largest_block": 262144,
+  "psram_free_min": 8378048,
+  "arena_bytes": 52524,
+  "alloc_fail": 0,
+  "load_us": 2555,
+  "largest_block_min": 196608,
+  "run_alloc_fail": 0,
+  "inf_skipped": 0,
+  "inf_fail": 0,
+  "detections": 100,
+  "threshold": 0.8,
+  "t1_gap_max_us": 20051,
+  "run_ms": 307180,
+  "seq_inserted": 114423
+ },
+ "detections": [
+  {
+   "sample": 26000,
+   "label_id": 5,
+   "score": 241
+  },
+  {
+   "sample": 64644,
+   "label_id": 4,
+   "score": 255
+  },
+  {
+   "sample": 94202,
+   "label_id": 10,
+   "score": 250
+  },
+  {
+   "sample": 125112,
+   "label_id": 3,
+   "score": 218
+  },
+  {
+   "sample": 154923,
+   "label_id": 8,
+   "score": 253
+  },
+  {
+   "sample": 192696,
+   "label_id": 3,
+   "score": 209
+  },
+  {
+   "sample": 282130,
+   "label_id": 4,
+   "score": 205
+  },
+  {
+   "sample": 320161,
+   "label_id": 10,
+   "score": 255
+  },
+  {
+   "sample": 378147,
+   "label_id": 9,
+   "score": 237
+  },
+  {
+   "sample": 413221,
+   "label_id": 4,
+   "score": 230
+  },
+  {
+   "sample": 444750,
+   "label_id": 7,
+   "score": 254
+  },
+  {
+   "sample": 479683,
+   "label_id": 10,
+   "score": 225
+  },
+  {
+   "sample": 506922,
+   "label_id": 2,
+   "score": 255
+  },
+  {
+   "sample": 599970,
+   "label_id": 6,
+   "score": 247
+  },
+  {
+   "sample": 697498,
+   "label_id": 7,
+   "score": 219
+  },
+  {
+   "sample": 732605,
+   "label_id": 10,
+   "score": 255
+  },
+  {
+   "sample": 761781,
+   "label_id": 4,
+   "score": 228
+  },
+  {
+   "sample": 830831,
+   "label_id": 8,
+   "score": 255
+  },
+  {
+   "sample": 875348,
+   "label_id": 11,
+   "score": 211
+  },
+  {
+   "sample": 890425,
+   "label_id": 3,
+   "score": 226
+  },
+  {
+   "sample": 925302,
+   "label_id": 6,
+   "score": 254
+  },
+  {
+   "sample": 956229,
+   "label_id": 9,
+   "score": 222
+  },
+  {
+   "sample": 990791,
+   "label_id": 3,
+   "score": 221
+  },
+  {
+   "sample": 1015707,
+   "label_id": 5,
+   "score": 232
+  },
+  {
+   "sample": 1054681,
+   "label_id": 10,
+   "score": 241
+  },
+  {
+   "sample": 1090613,
+   "label_id": 11,
+   "score": 253
+  },
+  {
+   "sample": 1120367,
+   "label_id": 6,
+   "score": 224
+  },
+  {
+   "sample": 1175180,
+   "label_id": 11,
+   "score": 254
+  },
+  {
+   "sample": 1215352,
+   "label_id": 6,
+   "score": 204
+  },
+  {
+   "sample": 1272084,
+   "label_id": 2,
+   "score": 255
+  },
+  {
+   "sample": 1305559,
+   "label_id": 3,
+   "score": 243
+  },
+  {
+   "sample": 1335663,
+   "label_id": 10,
+   "score": 255
+  },
+  {
+   "sample": 1388144,
+   "label_id": 8,
+   "score": 209
+  },
+  {
+   "sample": 1405243,
+   "label_id": 10,
+   "score": 245
+  },
+  {
+   "sample": 1434883,
+   "label_id": 2,
+   "score": 217
+  },
+  {
+   "sample": 1476467,
+   "label_id": 9,
+   "score": 212
+  },
+  {
+   "sample": 1498627,
+   "label_id": 9,
+   "score": 243
+  },
+  {
+   "sample": 1562348,
+   "label_id": 6,
+   "score": 241
+  },
+  {
+   "sample": 1599849,
+   "label_id": 9,
+   "score": 252
+  },
+  {
+   "sample": 1623292,
+   "label_id": 8,
+   "score": 251
+  },
+  {
+   "sample": 1656217,
+   "label_id": 3,
+   "score": 237
+  },
+  {
+   "sample": 1690278,
+   "label_id": 3,
+   "score": 248
+  },
+  {
+   "sample": 1823245,
+   "label_id": 9,
+   "score": 253
+  },
+  {
+   "sample": 1855422,
+   "label_id": 8,
+   "score": 251
+  },
+  {
+   "sample": 1913263,
+   "label_id": 11,
+   "score": 254
+  },
+  {
+   "sample": 2038916,
+   "label_id": 3,
+   "score": 234
+  },
+  {
+   "sample": 2077156,
+   "label_id": 2,
+   "score": 254
+  },
+  {
+   "sample": 2108739,
+   "label_id": 10,
+   "score": 206
+  },
+  {
+   "sample": 2171929,
+   "label_id": 5,
+   "score": 254
+  },
+  {
+   "sample": 2202257,
+   "label_id": 6,
+   "score": 252
+  },
+  {
+   "sample": 2234603,
+   "label_id": 5,
+   "score": 218
+  },
+  {
+   "sample": 2262887,
+   "label_id": 11,
+   "score": 247
+  },
+  {
+   "sample": 2398407,
+   "label_id": 6,
+   "score": 252
+  },
+  {
+   "sample": 2458750,
+   "label_id": 7,
+   "score": 215
+  },
+  {
+   "sample": 2492758,
+   "label_id": 5,
+   "score": 227
+  },
+  {
+   "sample": 2582432,
+   "label_id": 6,
+   "score": 255
+  },
+  {
+   "sample": 2652093,
+   "label_id": 7,
+   "score": 252
+  },
+  {
+   "sample": 2678657,
+   "label_id": 4,
+   "score": 232
+  },
+  {
+   "sample": 2718149,
+   "label_id": 8,
+   "score": 243
+  },
+  {
+   "sample": 2813154,
+   "label_id": 11,
+   "score": 254
+  },
+  {
+   "sample": 2855627,
+   "label_id": 8,
+   "score": 222
+  },
+  {
+   "sample": 2903171,
+   "label_id": 5,
+   "score": 232
+  },
+  {
+   "sample": 2973973,
+   "label_id": 7,
+   "score": 254
+  },
+  {
+   "sample": 3038807,
+   "label_id": 4,
+   "score": 239
+  },
+  {
+   "sample": 3068364,
+   "label_id": 8,
+   "score": 255
+  },
+  {
+   "sample": 3096415,
+   "label_id": 4,
+   "score": 254
+  },
+  {
+   "sample": 3135797,
+   "label_id": 3,
+   "score": 232
+  },
+  {
+   "sample": 3163408,
+   "label_id": 11,
+   "score": 254
+  },
+  {
+   "sample": 3230974,
+   "label_id": 5,
+   "score": 230
+  },
+  {
+   "sample": 3256656,
+   "label_id": 2,
+   "score": 231
+  },
+  {
+   "sample": 3292667,
+   "label_id": 4,
+   "score": 240
+  },
+  {
+   "sample": 3322979,
+   "label_id": 5,
+   "score": 255
+  },
+  {
+   "sample": 3353641,
+   "label_id": 5,
+   "score": 228
+  },
+  {
+   "sample": 3392130,
+   "label_id": 10,
+   "score": 242
+  },
+  {
+   "sample": 3417165,
+   "label_id": 4,
+   "score": 255
+  },
+  {
+   "sample": 3447566,
+   "label_id": 2,
+   "score": 255
+  },
+  {
+   "sample": 3480579,
+   "label_id": 11,
+   "score": 228
+  },
+  {
+   "sample": 3511173,
+   "label_id": 4,
+   "score": 255
+  },
+  {
+   "sample": 3709876,
+   "label_id": 5,
+   "score": 255
+  },
+  {
+   "sample": 3735410,
+   "label_id": 2,
+   "score": 255
+  },
+  {
+   "sample": 3770793,
+   "label_id": 7,
+   "score": 254
+  },
+  {
+   "sample": 3804049,
+   "label_id": 7,
+   "score": 255
+  },
+  {
+   "sample": 3835560,
+   "label_id": 11,
+   "score": 244
+  },
+  {
+   "sample": 3871777,
+   "label_id": 11,
+   "score": 239
+  },
+  {
+   "sample": 3936039,
+   "label_id": 7,
+   "score": 240
+  },
+  {
+   "sample": 3964063,
+   "label_id": 7,
+   "score": 214
+  },
+  {
+   "sample": 4159676,
+   "label_id": 5,
+   "score": 246
+  },
+  {
+   "sample": 4214896,
+   "label_id": 2,
+   "score": 226
+  },
+  {
+   "sample": 4283265,
+   "label_id": 9,
+   "score": 245
+  },
+  {
+   "sample": 4320977,
+   "label_id": 6,
+   "score": 215
+  },
+  {
+   "sample": 4345592,
+   "label_id": 9,
+   "score": 249
+  },
+  {
+   "sample": 4382405,
+   "label_id": 6,
+   "score": 255
+  },
+  {
+   "sample": 4504787,
+   "label_id": 3,
+   "score": 254
+  },
+  {
+   "sample": 4548841,
+   "label_id": 9,
+   "score": 248
+  },
+  {
+   "sample": 4568441,
+   "label_id": 6,
+   "score": 251
+  },
+  {
+   "sample": 4613012,
+   "label_id": 7,
+   "score": 206
+  },
+  {
+   "sample": 4703706,
+   "label_id": 8,
+   "score": 242
+  },
+  {
+   "sample": 4737798,
+   "label_id": 8,
+   "score": 252
+  },
+  {
+   "sample": 4766978,
+   "label_id": 8,
+   "score": 212
+  },
+  {
+   "sample": 4795002,
+   "label_id": 2,
+   "score": 254
+  }
+ ],
+ "tasks": {
+  "T1": {
+   "stack_free_min": 3284,
+   "cpu_pct": 0.49,
+   "activations": 15358,
+   "resp_mean_us": 58,
+   "resp_max_us": 107
+  },
+  "T2": {
+   "stack_free_min": 3380,
+   "cpu_pct": 3.93,
+   "activations": 15358,
+   "resp_mean_us": 4451,
+   "resp_max_us": 19265
+  },
+  "T3": {
+   "stack_free_min": 6804,
+   "cpu_pct": 18.43,
+   "activations": 3062,
+   "resp_mean_us": 18451,
+   "resp_max_us": 18609
+  },
+  "T4": {
+   "stack_free_min": 2404,
+   "cpu_pct": 0.08,
+   "activations": 3072,
+   "resp_mean_us": 50,
+   "resp_max_us": 88
+  }
+ },
+ "parse_errors": 0,
+ "duration_s": 308.467,
+ "run_id": "pilot-T01-R3",
+ "order": 4,
+ "seed": 11217216,
+ "factors": {
+  "model": "cnn"
+ },
+ "cfg": {
+  "demo": "off",
+  "affinity": "none",
+  "prio": "equal",
+  "load": "off",
+  "mem": "sram",
+  "alloc": "static",
+  "frag": "0",
+  "seq": "full",
+  "model": "cnn"
+ },
+ "attempts": 1,
+ "started": "2026-11-25T23:17:47+00:00"
+}

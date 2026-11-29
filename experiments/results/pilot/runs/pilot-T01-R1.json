@@ -1,0 +1,602 @@
+{
+ "status": "ok",
+ "result": {
+  "inferences": 3069,
+  "inf_mean_us": 17653,
+  "inf_sd_us": 8,
+  "inf_p95_us": 17663,
+  "inf_max_us": 17801,
+  "blocks_total": 15394,
+  "blocks_lost": 1,
+  "dma_ovf": 1,
+  "ring_ovf": 0,
+  "heap_free_min": 238992,
+  "heap_largest_block": 262144,
+  "psram_free_min": 8378048,
+  "arena_bytes": 52524,
+  "alloc_fail": 0,
+  "load_us": 2548,
+  "largest_block_min": 196608,
+  "run_alloc_fail": 0,
+  "inf_skipped": 0,
+  "inf_fail": 0,
+  "detections": 104,
+  "threshold": 0.8,
+  "t1_gap_max_us": 20058,
+  "run_ms": 307900,
+  "seq_inserted": 125772
+ },
+ "detections": [
+  {
+   "sample": 25621,
+   "label_id": 5,
+   "score": 240
+  },
+  {
+   "sample": 64297,
+   "label_id": 4,
+   "score": 254
+  },
+  {
+   "sample": 94345,
+   "label_id": 10,
+   "score": 253
+  },
+  {
+   "sample": 124519,
+   "label_id": 3,
+   "score": 205
+  },
+  {
+   "sample": 154938,
+   "label_id": 8,
+   "score": 253
+  },
+  {
+   "sample": 191917,
+   "label_id": 3,
+   "score": 253
+  },
+  {
+   "sample": 281876,
+   "label_id": 4,
+   "score": 233
+  },
+  {
+   "sample": 320101,
+   "label_id": 10,
+   "score": 255
+  },
+  {
+   "sample": 378267,
+   "label_id": 9,
+   "score": 246
+  },
+  {
+   "sample": 413729,
+   "label_id": 4,
+   "score": 214
+  },
+  {
+   "sample": 444429,
+   "label_id": 7,
+   "score": 254
+  },
+  {
+   "sample": 480777,
+   "label_id": 10,
+   "score": 253
+  },
+  {
+   "sample": 506967,
+   "label_id": 2,
+   "score": 255
+  },
+  {
+   "sample": 599488,
+   "label_id": 6,
+   "score": 238
+  },
+  {
+   "sample": 697706,
+   "label_id": 7,
+   "score": 249
+  },
+  {
+   "sample": 732649,
+   "label_id": 10,
+   "score": 255
+  },
+  {
+   "sample": 760658,
+   "label_id": 4,
+   "score": 252
+  },
+  {
+   "sample": 828881,
+   "label_id": 8,
+   "score": 204
+  },
+  {
+   "sample": 891005,
+   "label_id": 3,
+   "score": 218
+  },
+  {
+   "sample": 925437,
+   "label_id": 6,
+   "score": 255
+  },
+  {
+   "sample": 956206,
+   "label_id": 9,
+   "score": 205
+  },
+  {
+   "sample": 991707,
+   "label_id": 3,
+   "score": 237
+  },
+  {
+   "sample": 1016944,
+   "label_id": 5,
+   "score": 238
+  },
+  {
+   "sample": 1048385,
+   "label_id": 10,
+   "score": 204
+  },
+  {
+   "sample": 1091610,
+   "label_id": 11,
+   "score": 255
+  },
+  {
+   "sample": 1118549,
+   "label_id": 6,
+   "score": 218
+  },
+  {
+   "sample": 1174458,
+   "label_id": 11,
+   "score": 251
+  },
+  {
+   "sample": 1217717,
+   "label_id": 6,
+   "score": 254
+  },
+  {
+   "sample": 1271423,
+   "label_id": 2,
+   "score": 253
+  },
+  {
+   "sample": 1306569,
+   "label_id": 3,
+   "score": 238
+  },
+  {
+   "sample": 1334862,
+   "label_id": 10,
+   "score": 255
+  },
+  {
+   "sample": 1389539,
+   "label_id": 8,
+   "score": 220
+  },
+  {
+   "sample": 1405222,
+   "label_id": 10,
+   "score": 248
+  },
+  {
+   "sample": 1436125,
+   "label_id": 2,
+   "score": 255
+  },
+  {
+   "sample": 1476443,
+   "label_id": 9,
+   "score": 219
+  },
+  {
+   "sample": 1497904,
+   "label_id": 9,
+   "score": 212
+  },
+  {
+   "sample": 1563611,
+   "label_id": 6,
+   "score": 255
+  },
+  {
+   "sample": 1600226,
+   "label_id": 9,
+   "score": 255
+  },
+  {
+   "sample": 1623362,
+   "label_id": 8,
+   "score": 247
+  },
+  {
+   "sample": 1656590,
+   "label_id": 3,
+   "score": 216
+  },
+  {
+   "sample": 1690533,
+   "label_id": 3,
+   "score": 249
+  },
+  {
+   "sample": 1787165,
+   "label_id": 6,
+   "score": 219
+  },
+  {
+   "sample": 1824006,
+   "label_id": 9,
+   "score": 255
+  },
+  {
+   "sample": 1854199,
+   "label_id": 8,
+   "score": 208
+  },
+  {
+   "sample": 1913026,
+   "label_id": 11,
+   "score": 246
+  },
+  {
+   "sample": 2039381,
+   "label_id": 3,
+   "score": 236
+  },
+  {
+   "sample": 2077007,
+   "label_id": 2,
+   "score": 248
+  },
+  {
+   "sample": 2109429,
+   "label_id": 10,
+   "score": 250
+  },
+  {
+   "sample": 2169621,
+   "label_id": 5,
+   "score": 222
+  },
+  {
+   "sample": 2202763,
+   "label_id": 6,
+   "score": 255
+  },
+  {
+   "sample": 2235078,
+   "label_id": 5,
+   "score": 247
+  },
+  {
+   "sample": 2263602,
+   "label_id": 11,
+   "score": 254
+  },
+  {
+   "sample": 2396685,
+   "label_id": 6,
+   "score": 211
+  },
+  {
+   "sample": 2459311,
+   "label_id": 7,
+   "score": 221
+  },
+  {
+   "sample": 2492920,
+   "label_id": 5,
+   "score": 214
+  },
+  {
+   "sample": 2582098,
+   "label_id": 6,
+   "score": 254
+  },
+  {
+   "sample": 2651587,
+   "label_id": 7,
+   "score": 254
+  },
+  {
+   "sample": 2680523,
+   "label_id": 4,
+   "score": 255
+  },
+  {
+   "sample": 2718639,
+   "label_id": 8,
+   "score": 248
+  },
+  {
+   "sample": 2784586,
+   "label_id": 11,
+   "score": 206
+  },
+  {
+   "sample": 2813561,
+   "label_id": 11,
+   "score": 242
+  },
+  {
+   "sample": 2851928,
+   "label_id": 8,
+   "score": 235
+  },
+  {
+   "sample": 2903061,
+   "label_id": 5,
+   "score": 218
+  },
+  {
+   "sample": 2974452,
+   "label_id": 7,
+   "score": 255
+  },
+  {
+   "sample": 3038006,
+   "label_id": 4,
+   "score": 229
+  },
+  {
+   "sample": 3066584,
+   "label_id": 8,
+   "score": 206
+  },
+  {
+   "sample": 3095638,
+   "label_id": 4,
+   "score": 216
+  },
+  {
+   "sample": 3132191,
+   "label_id": 3,
+   "score": 234
+  },
+  {
+   "sample": 3163150,
+   "label_id": 11,
+   "score": 255
+  },
+  {
+   "sample": 3233132,
+   "label_id": 5,
+   "score": 217
+  },
+  {
+   "sample": 3256796,
+   "label_id": 2,
+   "score": 248
+  },
+  {
+   "sample": 3291898,
+   "label_id": 4,
+   "score": 248
+  },
+  {
+   "sample": 3321674,
+   "label_id": 5,
+   "score": 245
+  },
+  {
+   "sample": 3337674,
+   "label_id": 5,
+   "score": 212
+  },
+  {
+   "sample": 3354109,
+   "label_id": 5,
+   "score": 251
+  },
+  {
+   "sample": 3371708,
+   "label_id": 2,
+   "score": 235
+  },
+  {
+   "sample": 3391054,
+   "label_id": 10,
+   "score": 247
+  },
+  {
+   "sample": 3415609,
+   "label_id": 4,
+   "score": 207
+  },
+  {
+   "sample": 3447765,
+   "label_id": 2,
+   "score": 255
+  },
+  {
+   "sample": 3481571,
+   "label_id": 11,
+   "score": 246
+  },
+  {
+   "sample": 3510073,
+   "label_id": 4,
+   "score": 251
+  },
+  {
+   "sample": 3707906,
+   "label_id": 5,
+   "score": 222
+  },
+  {
+   "sample": 3735220,
+   "label_id": 2,
+   "score": 254
+  },
+  {
+   "sample": 3770516,
+   "label_id": 7,
+   "score": 239
+  },
+  {
+   "sample": 3802987,
+   "label_id": 7,
+   "score": 238
+  },
+  {
+   "sample": 3834238,
+   "label_id": 11,
+   "score": 227
+  },
+  {
+   "sample": 3871486,
+   "label_id": 11,
+   "score": 245
+  },
+  {
+   "sample": 3936997,
+   "label_id": 7,
+   "score": 243
+  },
+  {
+   "sample": 3963117,
+   "label_id": 7,
+   "score": 208
+  },
+  {
+   "sample": 4032149,
+   "label_id": 10,
+   "score": 210
+  },
+  {
+   "sample": 4159542,
+   "label_id": 5,
+   "score": 234
+  },
+  {
+   "sample": 4215059,
+   "label_id": 2,
+   "score": 238
+  },
+  {
+   "sample": 4283746,
+   "label_id": 9,
+   "score": 244
+  },
+  {
+   "sample": 4326352,
+   "label_id": 6,
+   "score": 210
+  },
+  {
+   "sample": 4345392,
+   "label_id": 9,
+   "score": 245
+  },
+  {
+   "sample": 4382176,
+   "label_id": 6,
+   "score": 254
+  },
+  {
+   "sample": 4457111,
+   "label_id": 2,
+   "score": 209
+  },
+  {
+   "sample": 4504132,
+   "label_id": 3,
+   "score": 228
+  },
+  {
+   "sample": 4548485,
+   "label_id": 9,
+   "score": 241
+  },
+  {
+   "sample": 4568109,
+   "label_id": 6,
+   "score": 231
+  },
+  {
+   "sample": 4700674,
+   "label_id": 8,
+   "score": 221
+  },
+  {
+   "sample": 4738460,
+   "label_id": 8,
+   "score": 252
+  },
+  {
+   "sample": 4768115,
+   "label_id": 8,
+   "score": 243
+  },
+  {
+   "sample": 4794853,
+   "label_id": 2,
+   "score": 255
+  }
+ ],
+ "tasks": {
+  "T1": {
+   "stack_free_min": 3284,
+   "cpu_pct": 0.51,
+   "activations": 15394,
+   "resp_mean_us": 63,
+   "resp_max_us": 106
+  },
+  "T2": {
+   "stack_free_min": 3380,
+   "cpu_pct": 3.95,
+   "activations": 15394,
+   "resp_mean_us": 4455,
+   "resp_max_us": 19262
+  },
+  "T3": {
+   "stack_free_min": 6804,
+   "cpu_pct": 18.43,
+   "activations": 3069,
+   "resp_mean_us": 18450,
+   "resp_max_us": 18602
+  },
+  "T4": {
+   "stack_free_min": 2404,
+   "cpu_pct": 0.08,
+   "activations": 3080,
+   "resp_mean_us": 49,
+   "resp_max_us": 84
+  }
+ },
+ "parse_errors": 0,
+ "duration_s": 309.281,
+ "run_id": "pilot-T01-R1",
+ "order": 1,
+ "seed": 747001645,
+ "factors": {
+  "model": "cnn"
+ },
+ "cfg": {
+  "demo": "off",
+  "affinity": "none",
+  "prio": "equal",
+  "load": "off",
+  "mem": "sram",
+  "alloc": "static",
+  "frag": "0",
+  "seq": "full",
+  "model": "cnn"
+ },
+ "attempts": 1,
+ "started": "2026-11-25T23:02:21+00:00"
+}
