@@ -1,0 +1,228 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1534
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f94
+entry 0x403c8908
+I (24) boot: ESP-IDF v6.0.3 2nd stage bootloader
+I (25) boot: compile time Nov 20 2026 05:36:49
+I (25) boot: Multicore bootloader
+I (25) boot: chip revision: v0.2
+I (28) boot: efuse block revision: v1.4
+I (31) boot.esp32s3: Boot SPI Speed : 80MHz
+I (35) boot.esp32s3: SPI Mode       : DIO
+I (39) boot.esp32s3: SPI Flash Size : 16MB
+I (43) boot: Enabling RNG early entropy source...
+I (47) boot: Partition Table:
+I (50) boot: ## Label            Usage          Type ST Offset   Length
+I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (69) boot:  2 factory          factory app      00 00 00010000 00300000
+I (76) boot:  3 sequence         Unknown data     01 40 00310000 00a00000
+I (82) boot: End of partition table
+I (86) esp_image: segment 0: paddr=00010020 vaddr=3c040020 size=ad808h (710664) map
+I (220) esp_image: segment 1: paddr=000bd830 vaddr=3fc91f00 size=027e8h ( 10216) load
+I (223) esp_image: segment 2: paddr=000c0020 vaddr=42000020 size=39d2ch (236844) map
+I (267) esp_image: segment 3: paddr=000f9d54 vaddr=3fc946e8 size=00each (  3756) load
+I (268) esp_image: segment 4: paddr=000fac08 vaddr=40374000 size=0de70h ( 56944) load
+I (283) esp_image: segment 5: paddr=00108a80 vaddr=50000000 size=00024h (    36) load
+I (290) boot: Loaded app from partition at offset 0x10000
+I (290) boot: Disabling RNG early entropy source...
+I (301) octal_psram: vendor id    : 0x0d (AP)
+I (301) octal_psram: dev id       : 0x02 (generation 3)
+I (302) octal_psram: density      : 0x03 (64 Mbit)
+I (304) octal_psram: good-die     : 0x01 (Pass)
+I (308) octal_psram: Latency      : 0x01 (Fixed)
+I (312) octal_psram: VCC          : 0x01 (3V)
+I (316) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (321) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (326) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (331) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (336) octal_psram: DriveStrength: 0x00 (1/1)
+I (340) MSPI Timing: Enter psram timing tuning
+I (345) esp_psram: Found 8MB PSRAM device
+I (348) esp_psram: Speed: 80MHz
+I (351) cpu_start: Multicore app
+I (760) esp_psram: SPI SRAM memory test OK
+I (769) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (769) cpu_start: Pro cpu start user code
+I (769) cpu_start: cpu freq: 240000000 Hz
+I (771) app_init: Application information:
+I (775) app_init: Project name:     kws_freertos
+I (779) app_init: App version:      d741011
+I (783) app_init: Compile time:     Nov 26 2026 21:26:08
+I (788) app_init: ELF file SHA256:  613a34167...
+I (792) app_init: ESP-IDF:          v6.0.3
+I (796) efuse_init: Min chip rev:     v0.0
+I (800) efuse_init: Max chip rev:     v0.99 
+I (804) efuse_init: Chip rev:         v0.2
+I (808) heap_init: Initializing. RAM available for dynamic allocation:
+I (814) heap_init: At 3FCA5B20 len 00043BF0 (270 KiB): RAM
+I (819) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (824) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (830) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (835) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (842) spi_flash: detected chip: generic
+I (845) spi_flash: flash io: dio
+I (848) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (854) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (861) main_task: Started on CPU0
+I (885) main_task: Calling app_main()
+ESP-IDF v6.0.3 | cores=2 rev=2
+free internal=321792 B (largest block 258048 B) | free PSRAM=8378608 B
+sequence partition: mapped
+READY
+EVAL,0,5,5
+EVAL,1,4,4
+EVAL,2,10,10
+EVAL,3,3,3
+EVAL,4,8,8
+EVAL,5,3,3
+EVAL,6,7,1
+EVAL,7,1,1
+EVAL,8,4,6
+EVAL,9,10,10
+EVAL,10,1,1
+EVAL,11,9,9
+EVAL,12,4,10
+EVAL,13,7,7
+EVAL,14,10,10
+EVAL,15,2,2
+EVAL,16,1,11
+EVAL,17,1,1
+EVAL,18,6,4
+EVAL,19,1,6
+EVAL,20,1,3
+EVAL,21,7,7
+EVAL,22,10,10
+EVAL,23,4,4
+EVAL,24,1,1
+EVAL,25,8,8
+EVAL,26,1,1
+EVAL,27,3,3
+EVAL,28,6,6
+EVAL,29,9,9
+EVAL,30,3,3
+EVAL,31,5,5
+EVAL,32,10,10
+EVAL,33,11,11
+EVAL,34,6,2
+EVAL,35,1,7
+EVAL,36,11,11
+EVAL,37,6,5
+EVAL,38,1,7
+EVAL,39,2,2
+EVAL,40,3,3
+EVAL,41,10,10
+EVAL,42,8,9
+EVAL,43,10,10
+EVAL,44,2,2
+EVAL,45,9,6
+EVAL,46,9,9
+EVAL,47,9,4
+EVAL,48,6,6
+EVAL,49,9,9
+EVAL,50,8,8
+EVAL,51,3,4
+EVAL,52,3,3
+EVAL,53,1,1
+EVAL,54,1,1
+EVAL,55,1,6
+EVAL,56,9,9
+EVAL,57,8,8
+EVAL,58,1,1
+EVAL,59,11,11
+EVAL,60,1,9
+EVAL,61,1,1
+EVAL,62,1,10
+EVAL,63,3,3
+EVAL,64,2,2
+EVAL,65,10,10
+EVAL,66,10,4
+EVAL,67,5,5
+EVAL,68,6,6
+EVAL,69,5,5
+EVAL,70,11,11
+EVAL,71,1,2
+EVAL,72,1,1
+EVAL,73,1,1
+EVAL,74,6,6
+EVAL,75,1,1
+EVAL,76,7,7
+EVAL,77,5,5
+EVAL,78,1,1
+EVAL,79,1,1
+EVAL,80,6,6
+EVAL,81,1,1
+EVAL,82,7,7
+EVAL,83,4,4
+EVAL,84,8,8
+EVAL,85,1,2
+EVAL,86,1,1
+EVAL,87,11,5
+EVAL,88,1,9
+EVAL,89,9,4
+EVAL,90,5,5
+EVAL,91,1,3
+EVAL,92,7,7
+EVAL,93,1,1
+EVAL,94,4,4
+EVAL,95,8,8
+EVAL,96,4,4
+EVAL,97,3,3
+EVAL,98,11,3
+EVAL,99,1,9
+EVAL,100,5,5
+EVAL,101,2,2
+EVAL,102,4,4
+EVAL,103,5,5
+EVAL,104,5,5
+EVAL,105,10,10
+EVAL,106,4,10
+EVAL,107,2,2
+EVAL,108,11,1
+EVAL,109,4,4
+EVAL,110,1,1
+EVAL,111,1,1
+EVAL,112,1,1
+EVAL,113,1,1
+EVAL,114,1,1
+EVAL,115,5,5
+EVAL,116,2,2
+EVAL,117,7,7
+EVAL,118,7,7
+EVAL,119,11,5
+EVAL,120,11,3
+EVAL,121,11,11
+EVAL,122,7,6
+EVAL,123,7,7
+EVAL,124,1,7
+EVAL,125,1,10
+EVAL,126,1,1
+EVAL,127,1,1
+EVAL,128,1,1
+EVAL,129,1,8
+EVAL,130,1,1
+EVAL,131,2,2
+EVAL,132,1,1
+EVAL,133,9,9
+EVAL,134,1,2
+EVAL,135,9,9
+EVAL,136,6,6
+EVAL,137,1,8
+EVAL,138,2,3
+EVAL,139,1,1
+EVAL,140,3,3
+EVAL,141,1,9
+EVAL,142,6,6
+EVAL,143,1,1
+EVAL,144,1,1
+EVAL,145,1,6
+EVAL,146,8,8
+EVAL,147,8,8
+EVAL,148,8,8
+EVAL,149,2,2
+EVAL_SUMMARY,model=dnn,mem=sram,correct=110,total=150,acc=0.7333,mfcc_clip_us=30464,inf_mean_us=22446,arena_used=8716
